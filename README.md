@@ -1,0 +1,2 @@
+# IntroKopli
+muutuja, if, andmetüübid
