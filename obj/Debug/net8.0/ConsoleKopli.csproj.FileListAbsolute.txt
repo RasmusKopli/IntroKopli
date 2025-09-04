@@ -1,0 +1,15 @@
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\bin\Debug\net8.0\ConsoleKopli.exe
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\bin\Debug\net8.0\ConsoleKopli.deps.json
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\bin\Debug\net8.0\ConsoleKopli.runtimeconfig.json
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\bin\Debug\net8.0\ConsoleKopli.dll
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\bin\Debug\net8.0\ConsoleKopli.pdb
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\obj\Debug\net8.0\ConsoleKopli.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\obj\Debug\net8.0\ConsoleKopli.AssemblyInfoInputs.cache
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\obj\Debug\net8.0\ConsoleKopli.AssemblyInfo.cs
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\obj\Debug\net8.0\ConsoleKopli.csproj.CoreCompileInputs.cache
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\obj\Debug\net8.0\ConsoleKopli.sourcelink.json
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\obj\Debug\net8.0\ConsoleKopli.dll
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\obj\Debug\net8.0\refint\ConsoleKopli.dll
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\obj\Debug\net8.0\ConsoleKopli.pdb
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\obj\Debug\net8.0\ConsoleKopli.genruntimeconfig.cache
+C:\Users\opilane\source\repos\R0pzxD\TARpe24_Prog_Robin\Practice\ConsoleKopli\obj\Debug\net8.0\ref\ConsoleKopli.dll
